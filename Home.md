@@ -1,1 +1,1 @@
-Welcome to the tianditu-python wiki!
+天地图Python
